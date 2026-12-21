@@ -22,3 +22,7 @@ Collect 100 gold and avoid the frogs.
 
 - Art: Sunny Land by Luis Zuno ([Ansimuz](https://ansimuz.itch.io/)), CC0
 - Music: Sunny Land music by Ansimuz, and music by [Pascal Belisle](https://soundcloud.com/thetoadz)
+
+---
+
+Part of my portfolio. More projects and my studies: [journey-to-ai-robotics](https://github.com/Sairanyx/journey-to-ai-robotics)
