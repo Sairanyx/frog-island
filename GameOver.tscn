@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" path="res://game_over.gd" id="1_m5o7e"]
 [ext_resource type="PackedScene" uid="uid://kt326v67yvkq" path="res://BG.tscn" id="2_ttkgg"]
-[ext_resource type="AudioStream" uid="uid://budf8a4c32fqo" path="res://SunnyLand Music/SunnyLand Music/adventure pack 2 ogg/Maniac.ogg" id="3_2v3ct"]
+[ext_resource type="AudioStream" path="res://SunnyLand Music/SunnyLand Music/adventure pack 2 ogg/Maniac.ogg" id="3_2v3ct"]
 
 [node name="Gamer Over" type="Control"]
 layout_mode = 3

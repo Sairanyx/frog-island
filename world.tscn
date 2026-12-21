@@ -1,12 +1,12 @@
 [gd_scene load_steps=12 format=3 uid="uid://meqrmcw0kump"]
 
 [ext_resource type="PackedScene" uid="uid://ctfs20px85fmw" path="res://Player/Player.tscn" id="1_ai6uq"]
-[ext_resource type="Texture2D" uid="uid://ccwdm0hnkhe7i" path="res://sunny-land-phaser-project/sunny-land/assets/environment/tileset.png" id="1_pwdx5"]
+[ext_resource type="Texture2D" path="res://sunny-land-phaser-project/sunny-land/assets/environment/tileset.png" id="1_pwdx5"]
 [ext_resource type="Script" path="res://bg.gd" id="1_rw72b"]
-[ext_resource type="Texture2D" uid="uid://h3ha7lwsluyx" path="res://sunny-land-phaser-project/sunny-land/assets/environment/back.png" id="2_5lqlt"]
+[ext_resource type="Texture2D" path="res://sunny-land-phaser-project/sunny-land/assets/environment/back.png" id="2_5lqlt"]
 [ext_resource type="PackedScene" uid="uid://c1tg45i0iivc4" path="res://frog.tscn" id="5_wprtf"]
 [ext_resource type="Script" path="res://collectables.gd" id="6_lqajb"]
-[ext_resource type="AudioStream" uid="uid://dcikalvgjb25r" path="res://SunnyLand Music/SunnyLand Music/Adventure pack 1 ogg/exploration.ogg" id="7_2wlvy"]
+[ext_resource type="AudioStream" path="res://SunnyLand Music/SunnyLand Music/Adventure pack 1 ogg/exploration.ogg" id="7_2wlvy"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_feo2e"]
 texture = ExtResource("1_pwdx5")

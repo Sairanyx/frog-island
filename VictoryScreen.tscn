@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" path="res://victory_screen.gd" id="1_c11l7"]
 [ext_resource type="PackedScene" uid="uid://kt326v67yvkq" path="res://BG.tscn" id="2_iaew3"]
-[ext_resource type="AudioStream" uid="uid://cvou1gjychk8g" path="res://SunnyLand Music/SunnyLand Music/Adventure pack 1 ogg/arcade.ogg" id="3_6wgkf"]
+[ext_resource type="AudioStream" path="res://SunnyLand Music/SunnyLand Music/Adventure pack 1 ogg/arcade.ogg" id="3_6wgkf"]
 
 [node name="VictoryScreen" type="Control"]
 layout_mode = 3

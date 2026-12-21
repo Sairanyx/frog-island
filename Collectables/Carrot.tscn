@@ -1,10 +1,10 @@
 [gd_scene load_steps=8 format=3 uid="uid://g7ambnjj3sod"]
 
-[ext_resource type="Texture2D" uid="uid://s0kw1aasigch" path="res://Sunny Land Collection Files/Assets/Environments/Forest/Forest Pack/PNG/sprites/misc/carrot/carrot-1.png" id="1_ipcmx"]
+[ext_resource type="Texture2D" path="res://Sunny Land Collection Files/Assets/Environments/Forest/Forest Pack/PNG/sprites/misc/carrot/carrot-1.png" id="1_ipcmx"]
 [ext_resource type="Script" path="res://Collectables/carrot.gd" id="1_xap7n"]
-[ext_resource type="Texture2D" uid="uid://cvv2ax6yw35h4" path="res://Sunny Land Collection Files/Assets/Environments/Forest/Forest Pack/PNG/sprites/misc/carrot/carrot-2.png" id="2_u4grg"]
-[ext_resource type="Texture2D" uid="uid://cbh7b4hlsoqnu" path="res://Sunny Land Collection Files/Assets/Environments/Forest/Forest Pack/PNG/sprites/misc/carrot/carrot-3.png" id="3_sfxv0"]
-[ext_resource type="Texture2D" uid="uid://clrhsf2q36atm" path="res://Sunny Land Collection Files/Assets/Environments/Forest/Forest Pack/PNG/sprites/misc/carrot/carrot-4.png" id="4_3qrku"]
+[ext_resource type="Texture2D" path="res://Sunny Land Collection Files/Assets/Environments/Forest/Forest Pack/PNG/sprites/misc/carrot/carrot-2.png" id="2_u4grg"]
+[ext_resource type="Texture2D" path="res://Sunny Land Collection Files/Assets/Environments/Forest/Forest Pack/PNG/sprites/misc/carrot/carrot-3.png" id="3_sfxv0"]
+[ext_resource type="Texture2D" path="res://Sunny Land Collection Files/Assets/Environments/Forest/Forest Pack/PNG/sprites/misc/carrot/carrot-4.png" id="4_3qrku"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_lfjed"]
 

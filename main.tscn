@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" path="res://main.gd" id="1_5j4lc"]
 [ext_resource type="PackedScene" uid="uid://kt326v67yvkq" path="res://BG.tscn" id="2_px1op"]
-[ext_resource type="AudioStream" uid="uid://dycn12thwsbf5" path="res://Music by Pascal Belisle/Music by Pascal Belisle/platformer_level03_loop.ogg" id="3_63ugc"]
+[ext_resource type="AudioStream" path="res://Music by Pascal Belisle/Music by Pascal Belisle/platformer_level03_loop.ogg" id="3_63ugc"]
 
 [node name="Main" type="Node2D"]
 position = Vector2(60, 41)
