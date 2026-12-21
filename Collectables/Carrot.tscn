@@ -1,0 +1,47 @@
+[gd_scene load_steps=8 format=3 uid="uid://g7ambnjj3sod"]
+
+[ext_resource type="Texture2D" uid="uid://s0kw1aasigch" path="res://Sunny Land Collection Files/Assets/Environments/Forest/Forest Pack/PNG/sprites/misc/carrot/carrot-1.png" id="1_ipcmx"]
+[ext_resource type="Script" path="res://Collectables/carrot.gd" id="1_xap7n"]
+[ext_resource type="Texture2D" uid="uid://cvv2ax6yw35h4" path="res://Sunny Land Collection Files/Assets/Environments/Forest/Forest Pack/PNG/sprites/misc/carrot/carrot-2.png" id="2_u4grg"]
+[ext_resource type="Texture2D" uid="uid://cbh7b4hlsoqnu" path="res://Sunny Land Collection Files/Assets/Environments/Forest/Forest Pack/PNG/sprites/misc/carrot/carrot-3.png" id="3_sfxv0"]
+[ext_resource type="Texture2D" uid="uid://clrhsf2q36atm" path="res://Sunny Land Collection Files/Assets/Environments/Forest/Forest Pack/PNG/sprites/misc/carrot/carrot-4.png" id="4_3qrku"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_lfjed"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_0kld6"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_ipcmx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_u4grg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_sfxv0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_3qrku")
+}],
+"loop": true,
+"name": &"Idle",
+"speed": 5.0
+}]
+
+[node name="Carrot" type="Area2D"]
+script = ExtResource("1_xap7n")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-1.19209e-07, 0)
+rotation = 0.0438361
+scale = Vector2(0.748701, 0.987455)
+shape = SubResource("CircleShape2D_lfjed")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+rotation = -0.0519201
+sprite_frames = SubResource("SpriteFrames_0kld6")
+animation = &"Idle"
+autoplay = "Idle"
+frame_progress = 0.48194
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

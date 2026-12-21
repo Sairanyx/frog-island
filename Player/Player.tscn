@@ -1,0 +1,298 @@
+[gd_scene load_steps=29 format=3 uid="uid://ctfs20px85fmw"]
+
+[ext_resource type="Texture2D" uid="uid://bo8f6vqx0kv2v" path="res://Sunny Land Collection Files/Assets/Environments/Forest/Forest Pack/PNG/spritesheets/player/hurt.png" id="1_hmngl"]
+[ext_resource type="Script" path="res://Player/player.gd" id="1_wrlq7"]
+[ext_resource type="Texture2D" uid="uid://ctnnkhpu10qra" path="res://Sunny Land Collection Files/Assets/Environments/Forest/Forest Pack/PNG/sprites/player/player-idle/player-idle-1.png" id="2_bf52j"]
+[ext_resource type="Texture2D" uid="uid://cx0lxnwl5mwou" path="res://Sunny Land Collection Files/Assets/Environments/Forest/Forest Pack/PNG/sprites/player/player-idle/player-idle-2.png" id="3_w5fu5"]
+[ext_resource type="Texture2D" uid="uid://cpy7wcmcmsmpq" path="res://Sunny Land Collection Files/Assets/Environments/Forest/Forest Pack/PNG/sprites/player/player-idle/player-idle-3.png" id="4_88mew"]
+[ext_resource type="Texture2D" uid="uid://1765rmdi4ie7" path="res://Sunny Land Collection Files/Assets/Environments/Forest/Forest Pack/PNG/sprites/player/player-idle/player-idle-4.png" id="5_vn6o6"]
+[ext_resource type="Texture2D" uid="uid://csr764wbqjxxs" path="res://Sunny Land Collection Files/Assets/Environments/Forest/Forest Pack/PNG/sprites/player/player-idle/player-idle-5.png" id="6_jxyje"]
+[ext_resource type="Texture2D" uid="uid://cnn5ctf55mmg0" path="res://Sunny Land Collection Files/Assets/Environments/Forest/Forest Pack/PNG/sprites/player/player-idle/player-idle-6.png" id="7_a4nri"]
+[ext_resource type="Texture2D" uid="uid://djju4wltj4sjt" path="res://Sunny Land Collection Files/Assets/Environments/Forest/Forest Pack/PNG/sprites/player/player-idle/player-idle-7.png" id="8_m4o4a"]
+[ext_resource type="Texture2D" uid="uid://b5rk5mnw2xkvm" path="res://Sunny Land Collection Files/Assets/Environments/Forest/Forest Pack/PNG/sprites/player/player-idle/player-idle-8.png" id="9_3xl03"]
+[ext_resource type="Texture2D" uid="uid://bwqau5m623qb0" path="res://Sunny Land Collection Files/Assets/Environments/Forest/Forest Pack/PNG/sprites/player/player-idle/player-idle-9.png" id="10_i6xxj"]
+[ext_resource type="Texture2D" uid="uid://dc14efd2j4gne" path="res://Sunny Land Collection Files/Assets/Environments/Forest/Forest Pack/PNG/sprites/player/player-jump/player-jump-1.png" id="11_2ct0w"]
+[ext_resource type="Texture2D" uid="uid://bontt2krsq7iv" path="res://Sunny Land Collection Files/Assets/Environments/Forest/Forest Pack/PNG/sprites/player/player-jump/player-jump-2.png" id="12_tlbto"]
+[ext_resource type="Texture2D" uid="uid://b7qu310dydbdv" path="res://Sunny Land Collection Files/Assets/Environments/Forest/Forest Pack/PNG/sprites/player/player-jump/player-jump-3.png" id="13_jixsf"]
+[ext_resource type="Texture2D" uid="uid://dspegli8t72rc" path="res://Sunny Land Collection Files/Assets/Environments/Forest/Forest Pack/PNG/sprites/player/player-jump/player-jump-4.png" id="14_c7aio"]
+[ext_resource type="Texture2D" uid="uid://dumqh46kfb2xx" path="res://Sunny Land Collection Files/Assets/Environments/Forest/Forest Pack/PNG/sprites/player/player-skip/player-skip-1.png" id="15_0bv4n"]
+[ext_resource type="Texture2D" uid="uid://c0wqhcekche5e" path="res://Sunny Land Collection Files/Assets/Environments/Forest/Forest Pack/PNG/sprites/player/player-skip/player-skip-6.png" id="20_86ykd"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_oiwkr"]
+radius = 8.0
+height = 20.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u8a8q"]
+atlas = ExtResource("1_hmngl")
+region = Rect2(0, 0, 37, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gmge7"]
+atlas = ExtResource("1_hmngl")
+region = Rect2(37, 0, 37, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_dypjm"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u8a8q")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gmge7")
+}],
+"loop": true,
+"name": &"Death",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_bf52j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_w5fu5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_88mew")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_vn6o6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_jxyje")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_a4nri")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_m4o4a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_3xl03")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_i6xxj")
+}],
+"loop": true,
+"name": &"Idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_2ct0w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_tlbto")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_jixsf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_c7aio")
+}],
+"loop": true,
+"name": &"Jump",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("15_0bv4n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_86ykd")
+}],
+"loop": true,
+"name": &"Run",
+"speed": 5.0
+}]
+
+[sub_resource type="Animation" id="Animation_vv8rp"]
+resource_name = "Death"
+length = 0.4
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AnimatedSprite2D:animation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"Idle"]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("AnimatedSprite2D:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 1,
+"values": []
+}
+
+[sub_resource type="Animation" id="Animation_rkfnt"]
+resource_name = "Fall"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AnimatedSprite2D:animation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"Jump"]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("AnimatedSprite2D:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [1]
+}
+
+[sub_resource type="Animation" id="Animation_bh0ju"]
+resource_name = "Idle"
+length = 0.8
+loop_mode = 1
+step = 0.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AnimatedSprite2D:animation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"Idle"]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("AnimatedSprite2D:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.298289, 0.4, 0.501281, 0.6, 0.699711, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [0, 1, 2, 3, 5, 6, 7, 8, 2]
+}
+
+[sub_resource type="Animation" id="Animation_nmat3"]
+resource_name = "Jump"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AnimatedSprite2D:animation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"Jump"]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("AnimatedSprite2D:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="Animation" id="Animation_sqdwq"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AnimatedSprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [1]
+}
+
+[sub_resource type="Animation" id="Animation_mpxpg"]
+resource_name = "Run"
+length = 0.2
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AnimatedSprite2D:animation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"Run"]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("AnimatedSprite2D:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [0, 1]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_iotxk"]
+_data = {
+"Death": SubResource("Animation_vv8rp"),
+"Fall": SubResource("Animation_rkfnt"),
+"Idle": SubResource("Animation_bh0ju"),
+"Jump": SubResource("Animation_nmat3"),
+"RESET": SubResource("Animation_sqdwq"),
+"Run": SubResource("Animation_mpxpg")
+}
+
+[node name="Player" type="CharacterBody2D"]
+script = ExtResource("1_wrlq7")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-1, -10)
+shape = SubResource("CapsuleShape2D_oiwkr")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(0, -16)
+sprite_frames = SubResource("SpriteFrames_dypjm")
+animation = &"Idle"
+frame = 1
+
+[node name="Camera2D" type="Camera2D" parent="."]
+zoom = Vector2(1.6, 1.6)
+limit_left = 0
+limit_top = 0
+limit_right = 2050
+limit_bottom = 450
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+"": SubResource("AnimationLibrary_iotxk")
+}
+autoplay = "Death"

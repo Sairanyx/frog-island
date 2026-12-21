@@ -1,0 +1,65 @@
+[gd_scene load_steps=4 format=3 uid="uid://vcw50wuqc1q6"]
+
+[ext_resource type="Script" path="res://game_over.gd" id="1_m5o7e"]
+[ext_resource type="PackedScene" uid="uid://kt326v67yvkq" path="res://BG.tscn" id="2_ttkgg"]
+[ext_resource type="AudioStream" uid="uid://budf8a4c32fqo" path="res://SunnyLand Music/SunnyLand Music/adventure pack 2 ogg/Maniac.ogg" id="3_2v3ct"]
+
+[node name="Gamer Over" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_m5o7e")
+
+[node name="BG" parent="." instance=ExtResource("2_ttkgg")]
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 0
+offset_left = 322.0
+offset_top = 65.0
+offset_right = 833.0
+offset_bottom = 192.0
+theme_override_colors/font_color = Color(0, 0.449339, 0, 1)
+theme_override_colors/font_shadow_color = Color(0.46692, 0.257676, 0.142925, 1)
+theme_override_font_sizes/font_size = 60
+text = "Game Over"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Restart" type="Button" parent="."]
+layout_mode = 0
+offset_left = 447.0
+offset_top = 257.0
+offset_right = 703.0
+offset_bottom = 384.0
+theme_override_font_sizes/font_size = 20
+text = "Restart"
+
+[node name="Quit 2" type="Button" parent="."]
+layout_mode = 0
+offset_left = 448.0
+offset_top = 448.0
+offset_right = 703.0
+offset_bottom = 576.0
+theme_override_font_sizes/font_size = 20
+text = "Quit"
+
+[node name="Label2" type="Label" parent="."]
+offset_left = 323.0
+offset_top = 163.0
+offset_right = 834.0
+offset_bottom = 246.0
+theme_override_colors/font_color = Color(0, 0.449339, 0, 1)
+theme_override_colors/font_shadow_color = Color(0.46692, 0.257676, 0.142925, 1)
+theme_override_font_sizes/font_size = 24
+text = "It Remains Frog Island"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="AudioStreamPlayerGameOver" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("3_2v3ct")
+autoplay = true
+parameters/looping = true
+
+[connection signal="pressed" from="Restart" to="." method="_on_restart_pressed"]
+[connection signal="pressed" from="Quit 2" to="." method="_on_quit_2_pressed"]

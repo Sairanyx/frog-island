@@ -1,0 +1,65 @@
+[gd_scene load_steps=4 format=3 uid="uid://cqokklp5bee48"]
+
+[ext_resource type="Script" path="res://victory_screen.gd" id="1_c11l7"]
+[ext_resource type="PackedScene" uid="uid://kt326v67yvkq" path="res://BG.tscn" id="2_iaew3"]
+[ext_resource type="AudioStream" uid="uid://cvou1gjychk8g" path="res://SunnyLand Music/SunnyLand Music/Adventure pack 1 ogg/arcade.ogg" id="3_6wgkf"]
+
+[node name="VictoryScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_c11l7")
+
+[node name="BG" parent="." instance=ExtResource("2_iaew3")]
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 0
+offset_left = 136.0
+offset_top = 61.0
+offset_right = 1021.0
+offset_bottom = 188.0
+theme_override_colors/font_color = Color(0, 0.449339, 0, 1)
+theme_override_colors/font_shadow_color = Color(0.46692, 0.257676, 0.142925, 1)
+theme_override_font_sizes/font_size = 60
+text = "Victory!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Restart" type="Button" parent="."]
+layout_mode = 0
+offset_left = 447.0
+offset_top = 257.0
+offset_right = 703.0
+offset_bottom = 384.0
+theme_override_font_sizes/font_size = 20
+text = "Restart"
+
+[node name="Quit 3" type="Button" parent="."]
+layout_mode = 0
+offset_left = 448.0
+offset_top = 448.0
+offset_right = 703.0
+offset_bottom = 576.0
+theme_override_font_sizes/font_size = 20
+text = "Quit"
+
+[node name="Label2" type="Label" parent="."]
+offset_left = 323.0
+offset_top = 161.0
+offset_right = 834.0
+offset_bottom = 244.0
+theme_override_colors/font_color = Color(0, 0.449339, 0, 1)
+theme_override_colors/font_shadow_color = Color(0.46692, 0.257676, 0.142925, 1)
+theme_override_font_sizes/font_size = 24
+text = "No more Frog Island ... now it is Bunny Island!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="AudioStreamPlayerVictoryScreen" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("3_6wgkf")
+autoplay = true
+parameters/looping = true
+
+[connection signal="pressed" from="Restart" to="." method="_on_restart_pressed"]
+[connection signal="pressed" from="Quit 3" to="." method="_on_quit_3_pressed"]
